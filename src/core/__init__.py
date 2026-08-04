@@ -1,3 +1,8 @@
+"""
+Core package.
+"""
+
+from .browser import BrowserManager
 from .exceptions import (
     MarketIntelligenceError,
     BrowserInitializationError,
@@ -9,6 +14,7 @@ from .exceptions import (
 )
 
 __all__ = [
+    "BrowserManager",
     "MarketIntelligenceError",
     "BrowserInitializationError",
     "BrowserClosedError",

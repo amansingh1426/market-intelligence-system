@@ -2,3 +2,7 @@
 2026-08-04 21:03:48.214 | SUCCESS  | __main__:main:10 - Logger initialized successfully
 2026-08-04 21:03:48.214 | WARNING  | __main__:main:11 - This is a warning message
 2026-08-04 21:03:48.214 | ERROR    | __main__:main:12 - This is a test error
+2026-08-04 21:30:26.174 | INFO     | src.core.browser:start:83 - Starting browser...
+2026-08-04 21:30:42.742 | SUCCESS  | src.core.browser:start:87 - Browser started successfully.
+2026-08-04 21:39:25.113 | INFO     | src.core.browser:close:116 - Closing browser...
+2026-08-04 21:39:25.356 | SUCCESS  | src.core.browser:close:122 - Browser closed.
