@@ -6,3 +6,159 @@
 2026-08-04 21:30:42.742 | SUCCESS  | src.core.browser:start:87 - Browser started successfully.
 2026-08-04 21:39:25.113 | INFO     | src.core.browser:close:116 - Closing browser...
 2026-08-04 21:39:25.356 | SUCCESS  | src.core.browser:close:122 - Browser closed.
+2026-08-04 21:47:09.457 | INFO     | src.core.browser:start:83 - Starting browser...
+2026-08-04 21:47:12.001 | SUCCESS  | src.core.browser:start:87 - Browser started successfully.
+2026-08-04 22:13:53.263 | INFO     | src.core.browser:start:101 - Starting browser...
+2026-08-04 22:13:55.728 | SUCCESS  | src.core.browser:start:105 - Browser started successfully.
+2026-08-04 22:29:52.349 | INFO     | src.core.browser:start:88 - Starting browser...
+2026-08-04 22:29:54.835 | SUCCESS  | src.core.browser:start:92 - Browser started successfully.
+2026-08-04 23:34:46.122 | INFO     | src.core.browser:start:88 - Starting browser...
+2026-08-04 23:34:48.605 | SUCCESS  | src.core.browser:start:92 - Browser started successfully.
+2026-08-04 23:34:48.606 | INFO     | src.scraper.twitter_scraper:start:53 - Opening X homepage...
+2026-08-04 23:34:50.066 | INFO     | src.scraper.twitter_scraper:start:63 - Current URL : https://x.com/
+2026-08-04 23:34:50.078 | INFO     | src.scraper.twitter_scraper:start:67 - Page Title  : X. It’s what’s happening / X
+2026-08-04 23:34:50.079 | SUCCESS  | src.scraper.twitter_scraper:start:71 - X homepage loaded.
+2026-08-04 23:36:25.330 | INFO     | src.scraper.twitter_scraper:search:91 - Searching keyword: NVIDIA
+2026-08-04 23:36:27.577 | INFO     | src.scraper.twitter_scraper:search:103 - Current URL : https://x.com/i/jf/onboarding/web?redirect_after_login=%2Fsearch%3Fq%3DNVIDIA%26src%3Dtyped_query%26f%3Dlive&mode=login
+2026-08-04 23:36:27.584 | INFO     | src.scraper.twitter_scraper:search:107 - Page Title  : X - The Everything App / X
+2026-08-04 23:36:47.622 | ERROR    | src.scraper.twitter_scraper:search:124 - Message: 
+Stacktrace:
+0   chromedriver                        0x000000010fc5d92a chromedriver + 4057386
+1   chromedriver                        0x000000010f8ebb3b chromedriver + 445243
+2   chromedriver                        0x000000010f94033b chromedriver + 791355
+3   chromedriver                        0x000000010f940681 chromedriver + 792193
+4   chromedriver                        0x000000010f98b124 chromedriver + 1098020
+5   chromedriver                        0x000000010f9882a1 chromedriver + 1086113
+6   chromedriver                        0x000000010f933c34 chromedriver + 740404
+7   chromedriver                        0x000000010f934a01 chromedriver + 743937
+8   chromedriver                        0x000000010fc2a938 chromedriver + 3848504
+9   chromedriver                        0x000000010fc2e2c6 chromedriver + 3863238
+10  chromedriver                        0x000000010fc0f35e chromedriver + 3736414
+11  chromedriver                        0x000000010fc2ee02 chromedriver + 3866114
+12  chromedriver                        0x000000010fc00170 chromedriver + 3674480
+13  chromedriver                        0x000000010fc4b5b8 chromedriver + 3982776
+14  chromedriver                        0x000000010fc4b74c chromedriver + 3983180
+15  chromedriver                        0x000000010fc5d5d1 chromedriver + 4056529
+16  libsystem_pthread.dylib             0x00007ff8168c0e05 _pthread_start + 115
+17  libsystem_pthread.dylib             0x00007ff8168bc857 thread_start + 15
+
+Traceback (most recent call last):
+
+  File "/Users/amankumarsingh/market-intelligence-system/main.py", line 36, in <module>
+    main()
+    └ <function main at 0x103ba0ea0>
+
+  File "/Users/amankumarsingh/market-intelligence-system/main.py", line 26, in main
+    scraper.search("NVIDIA")
+    │       └ <function TwitterScraper.search at 0x105ae8d60>
+    └ <src.scraper.twitter_scraper.TwitterScraper object at 0x105a97ce0>
+
+> File "/Users/amankumarsingh/market-intelligence-system/src/scraper/twitter_scraper.py", line 112, in search
+    WebDriverWait(self._driver, 20).until(
+    │             │    └ <selenium.webdriver.chrome.webdriver.WebDriver (session="0b01d18ea2be463a7eb01932afb153fe")>
+    │             └ <src.scraper.twitter_scraper.TwitterScraper object at 0x105a97ce0>
+    └ <class 'selenium.webdriver.support.wait.WebDriverWait'>
+
+  File "/Users/amankumarsingh/market-intelligence-system/.venv/lib/python3.12/site-packages/selenium/webdriver/support/wait.py", line 121, in until
+    raise TimeoutException(message, screen, stacktrace)
+          │                │        │       └ ['0   chromedriver                        0x000000010fc5d92a chromedriver + 4057386', '1   chromedriver                      ...
+          │                │        └ None
+          │                └ ''
+          └ <class 'selenium.common.exceptions.TimeoutException'>
+
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+0   chromedriver                        0x000000010fc5d92a chromedriver + 4057386
+1   chromedriver                        0x000000010f8ebb3b chromedriver + 445243
+2   chromedriver                        0x000000010f94033b chromedriver + 791355
+3   chromedriver                        0x000000010f940681 chromedriver + 792193
+4   chromedriver                        0x000000010f98b124 chromedriver + 1098020
+5   chromedriver                        0x000000010f9882a1 chromedriver + 1086113
+6   chromedriver                        0x000000010f933c34 chromedriver + 740404
+7   chromedriver                        0x000000010f934a01 chromedriver + 743937
+8   chromedriver                        0x000000010fc2a938 chromedriver + 3848504
+9   chromedriver                        0x000000010fc2e2c6 chromedriver + 3863238
+10  chromedriver                        0x000000010fc0f35e chromedriver + 3736414
+11  chromedriver                        0x000000010fc2ee02 chromedriver + 3866114
+12  chromedriver                        0x000000010fc00170 chromedriver + 3674480
+13  chromedriver                        0x000000010fc4b5b8 chromedriver + 3982776
+14  chromedriver                        0x000000010fc4b74c chromedriver + 3983180
+15  chromedriver                        0x000000010fc5d5d1 chromedriver + 4056529
+16  libsystem_pthread.dylib             0x00007ff8168c0e05 _pthread_start + 115
+17  libsystem_pthread.dylib             0x00007ff8168bc857 thread_start + 15
+
+2026-08-04 23:47:05.601 | INFO     | src.core.browser:start:88 - Starting browser...
+2026-08-04 23:47:07.861 | SUCCESS  | src.core.browser:start:92 - Browser started successfully.
+2026-08-04 23:47:07.862 | INFO     | src.scraper.twitter_scraper:start:53 - Opening X homepage...
+2026-08-04 23:47:09.102 | INFO     | src.scraper.twitter_scraper:start:63 - Current URL : https://x.com/
+2026-08-04 23:47:09.107 | INFO     | src.scraper.twitter_scraper:start:67 - Page Title  : X. It’s what’s happening / X
+2026-08-04 23:47:09.107 | SUCCESS  | src.scraper.twitter_scraper:start:71 - X homepage loaded.
+2026-08-04 23:50:51.982 | INFO     | src.scraper.twitter_scraper:search:91 - Searching keyword: NVIDIA
+2026-08-04 23:50:53.374 | INFO     | src.scraper.twitter_scraper:search:103 - Current URL : https://x.com/i/jf/onboarding/web?redirect_after_login=%2Fsearch%3Fq%3DNVIDIA%26src%3Dtyped_query%26f%3Dlive&mode=login
+2026-08-04 23:50:54.041 | INFO     | src.scraper.twitter_scraper:search:107 - Page Title  : X - The Everything App / X
+2026-08-04 23:51:14.103 | ERROR    | src.scraper.twitter_scraper:search:124 - Message: 
+Stacktrace:
+0   chromedriver                        0x000000010eaad92a chromedriver + 4057386
+1   chromedriver                        0x000000010e73bb3b chromedriver + 445243
+2   chromedriver                        0x000000010e79033b chromedriver + 791355
+3   chromedriver                        0x000000010e790681 chromedriver + 792193
+4   chromedriver                        0x000000010e7db124 chromedriver + 1098020
+5   chromedriver                        0x000000010e7d82a1 chromedriver + 1086113
+6   chromedriver                        0x000000010e783c34 chromedriver + 740404
+7   chromedriver                        0x000000010e784a01 chromedriver + 743937
+8   chromedriver                        0x000000010ea7a938 chromedriver + 3848504
+9   chromedriver                        0x000000010ea7e2c6 chromedriver + 3863238
+10  chromedriver                        0x000000010ea5f35e chromedriver + 3736414
+11  chromedriver                        0x000000010ea7ee02 chromedriver + 3866114
+12  chromedriver                        0x000000010ea50170 chromedriver + 3674480
+13  chromedriver                        0x000000010ea9b5b8 chromedriver + 3982776
+14  chromedriver                        0x000000010ea9b74c chromedriver + 3983180
+15  chromedriver                        0x000000010eaad5d1 chromedriver + 4056529
+16  libsystem_pthread.dylib             0x00007ff8168c0e05 _pthread_start + 115
+17  libsystem_pthread.dylib             0x00007ff8168bc857 thread_start + 15
+
+Traceback (most recent call last):
+
+  File "/Users/amankumarsingh/market-intelligence-system/main.py", line 36, in <module>
+    main()
+    └ <function main at 0x101c54ea0>
+
+  File "/Users/amankumarsingh/market-intelligence-system/main.py", line 26, in main
+    scraper.search("NVIDIA")
+    │       └ <function TwitterScraper.search at 0x103b8cd60>
+    └ <src.scraper.twitter_scraper.TwitterScraper object at 0x1038a6cc0>
+
+> File "/Users/amankumarsingh/market-intelligence-system/src/scraper/twitter_scraper.py", line 112, in search
+    WebDriverWait(self._driver, 20).until(
+    │             │    └ <selenium.webdriver.chrome.webdriver.WebDriver (session="a9e689ded93e499d01f1232d50a9538b")>
+    │             └ <src.scraper.twitter_scraper.TwitterScraper object at 0x1038a6cc0>
+    └ <class 'selenium.webdriver.support.wait.WebDriverWait'>
+
+  File "/Users/amankumarsingh/market-intelligence-system/.venv/lib/python3.12/site-packages/selenium/webdriver/support/wait.py", line 121, in until
+    raise TimeoutException(message, screen, stacktrace)
+          │                │        │       └ ['0   chromedriver                        0x000000010eaad92a chromedriver + 4057386', '1   chromedriver                      ...
+          │                │        └ None
+          │                └ ''
+          └ <class 'selenium.common.exceptions.TimeoutException'>
+
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+0   chromedriver                        0x000000010eaad92a chromedriver + 4057386
+1   chromedriver                        0x000000010e73bb3b chromedriver + 445243
+2   chromedriver                        0x000000010e79033b chromedriver + 791355
+3   chromedriver                        0x000000010e790681 chromedriver + 792193
+4   chromedriver                        0x000000010e7db124 chromedriver + 1098020
+5   chromedriver                        0x000000010e7d82a1 chromedriver + 1086113
+6   chromedriver                        0x000000010e783c34 chromedriver + 740404
+7   chromedriver                        0x000000010e784a01 chromedriver + 743937
+8   chromedriver                        0x000000010ea7a938 chromedriver + 3848504
+9   chromedriver                        0x000000010ea7e2c6 chromedriver + 3863238
+10  chromedriver                        0x000000010ea5f35e chromedriver + 3736414
+11  chromedriver                        0x000000010ea7ee02 chromedriver + 3866114
+12  chromedriver                        0x000000010ea50170 chromedriver + 3674480
+13  chromedriver                        0x000000010ea9b5b8 chromedriver + 3982776
+14  chromedriver                        0x000000010ea9b74c chromedriver + 3983180
+15  chromedriver                        0x000000010eaad5d1 chromedriver + 4056529
+16  libsystem_pthread.dylib             0x00007ff8168c0e05 _pthread_start + 115
+17  libsystem_pthread.dylib             0x00007ff8168bc857 thread_start + 15
+

@@ -59,3 +59,11 @@ class Config:
         "OUTPUT_FORMAT",
         "parquet",
     )
+    USE_CHROME_PROFILE = (
+    os.getenv("USE_CHROME_PROFILE", "False").lower() == "true"
+)
+
+CHROME_PROFILE = os.getenv(
+    "CHROME_PROFILE",
+    "Default",
+)

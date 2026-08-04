@@ -31,6 +31,7 @@ class Tweet:
     url: str = ""
 
     keyword: str = ""
+    sentiment: float | None = None
 
     def to_dict(self) -> dict:
         """
@@ -48,6 +49,7 @@ class Tweet:
             "hashtags": self.hashtags,
             "url": self.url,
             "keyword": self.keyword,
+            "sentiment": self.sentiment,
         }
 
     def __str__(self) -> str:
