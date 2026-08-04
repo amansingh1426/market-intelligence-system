@@ -1,5 +1,15 @@
+from src.core import BrowserInitializationError
+
+
 def main():
-    print("Market Intelligence System initialized successfully!")
+    try:
+        raise BrowserInitializationError(
+            "Chrome could not be initialized."
+        )
+
+    except BrowserInitializationError as error:
+        print(f"SUCCESS: {error}")
+
 
 if __name__ == "__main__":
     main()
