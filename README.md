@@ -1,6 +1,23 @@
 # 📈 Market Intelligence System
 
-A Python-based Market Intelligence System that automates the collection, processing, and analysis of financial discussions from X (Twitter). The system extracts tweet data, performs text preprocessing, analyzes market sentiment, generates trading signals, and visualizes insights.
+[![CI](https://github.com/amansingh1426/market-intelligence-system/actions/workflows/ci.yml/badge.svg)](https://github.com/amansingh1426/market-intelligence-system/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
+Compare the existing word-list score with a deterministic binary text classifier. Use Python 3.12. Labels describe text sentiment only. Neither the demo nor the evaluation measures trading returns.
+
+```mermaid
+flowchart TD
+    Examples --> Cleaning
+    Cleaning --> Lexicon
+    Lexicon --> Reports
+    Labeled[Time-ordered labeled posts] --> Training
+    Training --> Evaluation
+    Lexicon --> Evaluation
+```
+
+[Verification guide](docs/verification.md) · [Model card](docs/MODEL_CARD.md)
+
+
+Analyze sample financial posts with a Python text-processing pipeline. The default run uses built-in examples. Browser collection is experimental.
 
 ---
 
@@ -106,7 +123,7 @@ market-intelligence-system/
 Clone the repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/amansingh1426/market-intelligence-system.git
 cd market-intelligence-system
 ```
 
@@ -207,3 +224,7 @@ The scraping module is implemented using Selenium. During testing, X redirected 
 GitHub: https://github.com/amansingh1426
 
 LinkedIn: https://linkedin.com/in/aman-kumar-singh-254807288
+
+## License and contact
+
+[MIT](LICENSE) for original code. External models, data and media retain their own terms. [Aman Kumar Singh](https://github.com/amansingh1426) · [Report an issue](https://github.com/amansingh1426/market-intelligence-system/issues)
