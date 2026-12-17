@@ -17,3 +17,5 @@ jobs:
           ruff check .
           python -m unittest discover -s tests -v
           python -m compileall -q src demo.py main.py
+          docker build -t sentiment .
+          docker run --rm sentiment python -c "from streamlit.testing.v1 import AppTest; app=AppTest.from_file('demo.py').run(timeout=45); assert not app.exception"
