@@ -4,7 +4,7 @@ TF-IDF keyword extraction.
 
 from __future__ import annotations
 
-from sklearn.feature_extraction.text import TfidfVectorizer
+
 
 from src.models import Tweet
 
@@ -32,6 +32,7 @@ class KeywordExtractor:
         if not corpus:
             return []
 
+        from sklearn.feature_extraction.text import TfidfVectorizer
         vectorizer = TfidfVectorizer(
             stop_words="english",
             max_features=100,
